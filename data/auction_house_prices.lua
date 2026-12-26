@@ -80,8 +80,8 @@ return {
     average = 0.2669833333333333, 
   }, 
   [3546] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2203.0, 
+    average = 0.0273, 
   }, 
   [3553] = { 
     volume = 350.0, 
@@ -176,8 +176,8 @@ return {
     average = 0.050800000000000005, 
   }, 
   [4014] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 96.9999, 
   }, 
   [4052] = { 
     volume = 15810.0, 
@@ -232,8 +232,8 @@ return {
     average = 0.02698125000000001, 
   }, 
   [7764] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 23.49, 
   }, 
   [7992] = { 
     volume = 2222.0, 
@@ -332,8 +332,8 @@ return {
     average = 0.4273, 
   }, 
   [8035] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 81.0, 
+    average = 0.8267, 
   }, 
   [8036] = { 
     volume = 23641.0, 
@@ -376,8 +376,8 @@ return {
     average = 0.16724444444444445, 
   }, 
   [8067] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 65.0, 
+    average = 7.4990499999999995, 
   }, 
   [8076] = { 
     volume = 107.0, 
@@ -420,8 +420,8 @@ return {
     average = 5.5072, 
   }, 
   [8086] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 5.3450999999999995, 
   }, 
   [8180] = { 
     volume = 1.0, 
@@ -434,6 +434,10 @@ return {
   [8190] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [8207] = { 
+    volume = 1.0, 
+    average = 1.2525, 
   }, 
   [8211] = { 
     volume = nan, 
@@ -486,6 +490,10 @@ return {
   [8326] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [8329] = { 
+    volume = 10.0, 
+    average = 1.0, 
   }, 
   [8330] = { 
     volume = 800.0, 
@@ -564,8 +572,8 @@ return {
     average = nan, 
   }, 
   [14620] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1367.0, 
+    average = 0.06122857142857143, 
   }, 
   [14621] = { 
     volume = 481.0, 
@@ -628,12 +636,12 @@ return {
     average = nan, 
   }, 
   [14971] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 509.0, 
+    average = 0.31046153846153846, 
   }, 
   [15563] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1222.0, 
   }, 
   [15581] = { 
     volume = 10.0, 
@@ -824,16 +832,16 @@ return {
     average = 0.4185125, 
   }, 
   [16270] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 0.0385, 
   }, 
   [16271] = { 
     volume = nan, 
     average = nan, 
   }, 
   [16272] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 0.031, 
   }, 
   [16273] = { 
     volume = 100.0, 
@@ -920,8 +928,8 @@ return {
     average = 1.9436469999999983, 
   }, 
   [16350] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 57.0, 
+    average = 0.55868, 
   }, 
   [16351] = { 
     volume = 174.0, 
@@ -968,8 +976,8 @@ return {
     average = nan, 
   }, 
   [17630] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1449.9999, 
   }, 
   [17664] = { 
     volume = nan, 
@@ -1060,12 +1068,12 @@ return {
     average = 0.2498, 
   }, 
   [18162] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1.2332, 
   }, 
   [18163] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 0.1999, 
   }, 
   [18442] = { 
     volume = 18.0, 
@@ -1108,8 +1116,8 @@ return {
     average = 160.7774, 
   }, 
   [18664] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 50.9998, 
   }, 
   [18749] = { 
     volume = 219.0, 
@@ -1120,8 +1128,8 @@ return {
     average = 0.9972666666666665, 
   }, 
   [18760] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 294.0, 
+    average = 0.7699666666666666, 
   }, 
   [18795] = { 
     volume = nan, 
@@ -1134,6 +1142,10 @@ return {
   [18818] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [18819] = { 
+    volume = 2.0, 
+    average = 2000.0, 
   }, 
   [18820] = { 
     volume = 1.0, 
@@ -1200,16 +1212,16 @@ return {
     average = 1.1330333333333333, 
   }, 
   [18954] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 259.0, 
+    average = 0.9997999999999999, 
   }, 
   [18955] = { 
     volume = nan, 
     average = nan, 
   }, 
   [19020] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 5.0, 
+    average = 29.9798, 
   }, 
   [19035] = { 
     volume = 1300.0, 
@@ -1244,8 +1256,8 @@ return {
     average = 299.9993, 
   }, 
   [19329] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 900.9995, 
   }, 
   [19330] = { 
     volume = nan, 
@@ -1256,8 +1268,8 @@ return {
     average = nan, 
   }, 
   [19332] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1900.0, 
   }, 
   [19333] = { 
     volume = nan, 
@@ -1316,8 +1328,8 @@ return {
     average = 101.99965, 
   }, 
   [19409] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 170.886, 
   }, 
   [19410] = { 
     volume = 33.0, 
@@ -1348,16 +1360,16 @@ return {
     average = nan, 
   }, 
   [19468] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 8.0, 
+    average = 47.9999, 
   }, 
   [19469] = { 
     volume = nan, 
     average = nan, 
   }, 
   [19470] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 209.9599, 
   }, 
   [19472] = { 
     volume = 1.0, 
@@ -1384,8 +1396,8 @@ return {
     average = 0.8266666666666667, 
   }, 
   [19945] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1000.0, 
+    average = 0.1475, 
   }, 
   [19946] = { 
     volume = 1590.0, 
@@ -1707,6 +1719,10 @@ return {
     volume = nan, 
     average = nan, 
   }, 
+  [21875] = { 
+    volume = 1.0, 
+    average = 2.1, 
+  }, 
   [21877] = { 
     volume = nan, 
     average = nan, 
@@ -1816,8 +1832,8 @@ return {
     average = nan, 
   }, 
   [21961] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 2.1, 
   }, 
   [21962] = { 
     volume = nan, 
@@ -1886,6 +1902,10 @@ return {
   [22023] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [22027] = { 
+    volume = 1.0, 
+    average = 10.0, 
   }, 
   [22030] = { 
     volume = nan, 
@@ -1959,6 +1979,10 @@ return {
     volume = nan, 
     average = nan, 
   }, 
+  [22101] = { 
+    volume = 1.0, 
+    average = 5.3, 
+  }, 
   [22104] = { 
     volume = nan, 
     average = nan, 
@@ -2020,8 +2044,8 @@ return {
     average = nan, 
   }, 
   [22158] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 283.8994666666667, 
   }, 
   [22163] = { 
     volume = nan, 
@@ -2050,6 +2074,10 @@ return {
   [22183] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [22186] = { 
+    volume = 1.0, 
+    average = 10.0, 
   }, 
   [22203] = { 
     volume = nan, 
@@ -2080,8 +2108,8 @@ return {
     average = nan, 
   }, 
   [22220] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 12.0, 
   }, 
   [22223] = { 
     volume = nan, 
@@ -2212,8 +2240,8 @@ return {
     average = nan, 
   }, 
   [22423] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 2.1, 
   }, 
   [22441] = { 
     volume = nan, 
@@ -2580,16 +2608,16 @@ return {
     average = 0.1177, 
   }, 
   [23698] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 2224.99995, 
   }, 
   [23722] = { 
     volume = nan, 
     average = nan, 
   }, 
   [23725] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 88.99967500000001, 
   }, 
   [23735] = { 
     volume = 1.0, 
@@ -2904,8 +2932,8 @@ return {
     average = 0.0833, 
   }, 
   [24912] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 6.0, 
+    average = 0.050166666666666665, 
   }, 
   [24913] = { 
     volume = 24.0, 
@@ -2983,6 +3011,10 @@ return {
     volume = nan, 
     average = nan, 
   }, 
+  [25484] = { 
+    volume = 1.0, 
+    average = 1.0, 
+  }, 
   [25488] = { 
     volume = nan, 
     average = nan, 
@@ -3006,6 +3038,10 @@ return {
   [25502] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [25505] = { 
+    volume = 1.0, 
+    average = 5.0, 
   }, 
   [25507] = { 
     volume = nan, 
@@ -3103,6 +3139,10 @@ return {
     volume = nan, 
     average = nan, 
   }, 
+  [25611] = { 
+    volume = 1.0, 
+    average = 5.0, 
+  }, 
   [25617] = { 
     volume = nan, 
     average = nan, 
@@ -3136,8 +3176,8 @@ return {
     average = nan, 
   }, 
   [25631] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 0.02, 
   }, 
   [25632] = { 
     volume = nan, 
@@ -3196,12 +3236,12 @@ return {
     average = 29.232513043478267, 
   }, 
   [26441] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 7.0, 
   }, 
   [26442] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 7.0, 
+    average = 3.4966, 
   }, 
   [26444] = { 
     volume = nan, 
@@ -3416,8 +3456,8 @@ return {
     average = nan, 
   }, 
   [27008] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 44.8796, 
   }, 
   [27009] = { 
     volume = nan, 
@@ -3444,8 +3484,8 @@ return {
     average = nan, 
   }, 
   [27017] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 0.1462, 
   }, 
   [27018] = { 
     volume = nan, 
@@ -3488,8 +3528,8 @@ return {
     average = nan, 
   }, 
   [27036] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 21.0, 
   }, 
   [27037] = { 
     volume = nan, 
@@ -3510,6 +3550,14 @@ return {
   [27204] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [27205] = { 
+    volume = 1.0, 
+    average = 1399.0, 
+  }, 
+  [27207] = { 
+    volume = 1.0, 
+    average = 1499.9999, 
   }, 
   [27209] = { 
     volume = nan, 
@@ -3544,8 +3592,8 @@ return {
     average = nan, 
   }, 
   [27222] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 154.0, 
+    average = 0.0030064935064935067, 
   }, 
   [27223] = { 
     volume = 91.0, 
@@ -3628,12 +3676,12 @@ return {
     average = nan, 
   }, 
   [27247] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 184.0, 
+    average = 0.6647500000000001, 
   }, 
   [27248] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 10.0, 
+    average = 0.8191666666666667, 
   }, 
   [27249] = { 
     volume = nan, 
@@ -3648,8 +3696,8 @@ return {
     average = 0.7199, 
   }, 
   [27252] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 598.0, 
+    average = 0.4664660606060606, 
   }, 
   [27253] = { 
     volume = nan, 
@@ -3696,8 +3744,8 @@ return {
     average = 242.99990000000003, 
   }, 
   [27296] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 179.0, 
   }, 
   [27297] = { 
     volume = 4.0, 
@@ -3780,8 +3828,8 @@ return {
     average = 79.98505, 
   }, 
   [27439] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 15.0, 
   }, 
   [27440] = { 
     volume = 1.0, 
@@ -3792,20 +3840,24 @@ return {
     average = 20.0, 
   }, 
   [27444] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1.0, 
+  }, 
+  [27445] = { 
+    volume = 1.0, 
+    average = 1.0, 
   }, 
   [27448] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 1.0, 
   }, 
   [27449] = { 
     volume = 2.0, 
     average = 19.999850000000002, 
   }, 
   [27450] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1.0, 
   }, 
   [27496] = { 
     volume = 10.0, 
@@ -3830,6 +3882,10 @@ return {
   [27548] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [27581] = { 
+    volume = 1.0, 
+    average = 4.0, 
   }, 
   [27622] = { 
     volume = nan, 
@@ -3864,8 +3920,8 @@ return {
     average = nan, 
   }, 
   [27902] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1.9994, 
   }, 
   [27994] = { 
     volume = nan, 
@@ -3936,8 +3992,8 @@ return {
     average = 159.34277586206895, 
   }, 
   [28125] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 9.0, 
   }, 
   [28175] = { 
     volume = 4490.0, 
@@ -4140,12 +4196,12 @@ return {
     average = 10.414440000000004, 
   }, 
   [28303] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 9.0, 
+    average = 0.7453333333333333, 
   }, 
   [28304] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 11.0, 
+    average = 0.4901, 
   }, 
   [28305] = { 
     volume = 1697.0, 
@@ -4176,12 +4232,12 @@ return {
     average = 20.889, 
   }, 
   [28326] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 80.0, 
   }, 
   [28386] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 299.8843, 
   }, 
   [28480] = { 
     volume = 12.0, 
@@ -4196,8 +4252,8 @@ return {
     average = 30.251925, 
   }, 
   [28483] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 23.0, 
+    average = 23.499769999999998, 
   }, 
   [28485] = { 
     volume = 201.0, 
@@ -4264,8 +4320,8 @@ return {
     average = nan, 
   }, 
   [29013] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 333.0, 
   }, 
   [29028] = { 
     volume = nan, 
@@ -4340,8 +4396,8 @@ return {
     average = nan, 
   }, 
   [29687] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 269.98, 
   }, 
   [29689] = { 
     volume = 1.0, 
@@ -4452,8 +4508,8 @@ return {
     average = nan, 
   }, 
   [30269] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 269.9798, 
   }, 
   [30271] = { 
     volume = 1.0, 
@@ -4604,12 +4660,12 @@ return {
     average = nan, 
   }, 
   [30947] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 9.9999, 
   }, 
   [30948] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 9.99985, 
   }, 
   [30949] = { 
     volume = nan, 
@@ -4628,6 +4684,10 @@ return {
     average = 10.0, 
   }, 
   [30959] = { 
+    volume = nan, 
+    average = nan, 
+  }, 
+  [30960] = { 
     volume = nan, 
     average = nan, 
   }, 
@@ -4684,8 +4744,8 @@ return {
     average = 1274.9996500000002, 
   }, 
   [30989] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1449.0, 
   }, 
   [30990] = { 
     volume = nan, 
@@ -4808,8 +4868,8 @@ return {
     average = nan, 
   }, 
   [31066] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 14.0, 
+    average = 0.5522285714285714, 
   }, 
   [31067] = { 
     volume = 20.0, 
@@ -4828,8 +4888,8 @@ return {
     average = nan, 
   }, 
   [31072] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 12.0, 
+    average = 0.4086, 
   }, 
   [31073] = { 
     volume = 17.0, 
@@ -4844,8 +4904,8 @@ return {
     average = nan, 
   }, 
   [31078] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 9.0, 
+    average = 0.22695, 
   }, 
   [31079] = { 
     volume = 28.0, 
@@ -4860,8 +4920,8 @@ return {
     average = nan, 
   }, 
   [31085] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 18.0, 
+    average = 0.7020303030303031, 
   }, 
   [31195] = { 
     volume = nan, 
@@ -4936,12 +4996,12 @@ return {
     average = nan, 
   }, 
   [31406] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 60000.0, 
   }, 
   [31408] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 15555.0, 
   }, 
   [31409] = { 
     volume = nan, 
@@ -4952,8 +5012,8 @@ return {
     average = nan, 
   }, 
   [31413] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 23000.0, 
   }, 
   [31415] = { 
     volume = nan, 
@@ -4984,8 +5044,8 @@ return {
     average = nan, 
   }, 
   [31461] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 50000.0, 
   }, 
   [31465] = { 
     volume = nan, 
@@ -5006,6 +5066,10 @@ return {
   [31479] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [31483] = { 
+    volume = 1.0, 
+    average = 26500.0, 
   }, 
   [31487] = { 
     volume = nan, 
@@ -5192,8 +5256,8 @@ return {
     average = nan, 
   }, 
   [31657] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 8250.0, 
   }, 
   [31658] = { 
     volume = nan, 
@@ -5307,6 +5371,10 @@ return {
     volume = nan, 
     average = nan, 
   }, 
+  [31941] = { 
+    volume = 1.0, 
+    average = 222.0, 
+  }, 
   [31974] = { 
     volume = 20.0, 
     average = 288.99863684210527, 
@@ -5352,16 +5420,16 @@ return {
     average = nan, 
   }, 
   [32575] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 0.5398999999999999, 
   }, 
   [32576] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 14.999600000000001, 
   }, 
   [32578] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 5.0, 
   }, 
   [32582] = { 
     volume = nan, 
@@ -5392,16 +5460,16 @@ return {
     average = 39.96803333333333, 
   }, 
   [32936] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 39.980000000000004, 
   }, 
   [32937] = { 
     volume = 5.0, 
     average = 39.97995, 
   }, 
   [32938] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 82.0, 
   }, 
   [32939] = { 
     volume = nan, 
@@ -5524,8 +5592,8 @@ return {
     average = nan, 
   }, 
   [34640] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 29555.0, 
   }, 
   [34643] = { 
     volume = 1.0, 
@@ -5548,8 +5616,8 @@ return {
     average = 2999.0, 
   }, 
   [34649] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 29500.0, 
   }, 
   [34652] = { 
     volume = nan, 
@@ -5574,6 +5642,10 @@ return {
   [34670] = { 
     volume = nan, 
     average = nan, 
+  }, 
+  [34679] = { 
+    volume = 1.0, 
+    average = 9000.0, 
   }, 
   [34682] = { 
     volume = nan, 
@@ -5660,8 +5732,8 @@ return {
     average = 28.10495, 
   }, 
   [34743] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 143.4425, 
   }, 
   [34744] = { 
     volume = 1.0, 
@@ -5672,12 +5744,12 @@ return {
     average = 80.98895, 
   }, 
   [34746] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 49.249500000000005, 
   }, 
   [34747] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 6.0, 
+    average = 15.499266666666665, 
   }, 
   [34748] = { 
     volume = 2.0, 
@@ -5696,8 +5768,8 @@ return {
     average = 180.99855000000002, 
   }, 
   [34754] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 9.0, 
+    average = 13.110677777777777, 
   }, 
   [34755] = { 
     volume = 1.0, 
@@ -5712,8 +5784,8 @@ return {
     average = 3000.0, 
   }, 
   [34758] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1400.9999, 
   }, 
   [34760] = { 
     volume = 2.0, 
@@ -5732,8 +5804,8 @@ return {
     average = nan, 
   }, 
   [34919] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 13.5, 
   }, 
   [34936] = { 
     volume = nan, 
@@ -5748,8 +5820,8 @@ return {
     average = nan, 
   }, 
   [34939] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 150.0, 
   }, 
   [34940] = { 
     volume = nan, 
@@ -5780,8 +5852,8 @@ return {
     average = 7.551152631578943, 
   }, 
   [35060] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 17.0, 
+    average = 10.1068625, 
   }, 
   [35138] = { 
     volume = 9.0, 
@@ -5820,8 +5892,8 @@ return {
     average = nan, 
   }, 
   [35263] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 10.0, 
+    average = 168.88279999999997, 
   }, 
   [35264] = { 
     volume = 1.0, 
@@ -5912,12 +5984,12 @@ return {
     average = nan, 
   }, 
   [35405] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 1775.0, 
   }, 
   [35407] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 4998.0, 
   }, 
   [35411] = { 
     volume = nan, 
@@ -6116,8 +6188,8 @@ return {
     average = nan, 
   }, 
   [35756] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 599.882, 
   }, 
   [35885] = { 
     volume = 2651.0, 
@@ -6148,8 +6220,8 @@ return {
     average = nan, 
   }, 
   [35927] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 2.988, 
   }, 
   [35928] = { 
     volume = nan, 
@@ -6224,8 +6296,8 @@ return {
     average = nan, 
   }, 
   [35952] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 4.9989, 
   }, 
   [35953] = { 
     volume = nan, 
@@ -6292,12 +6364,12 @@ return {
     average = nan, 
   }, 
   [35971] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 4.5099, 
   }, 
   [35972] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 19.9995, 
   }, 
   [35973] = { 
     volume = nan, 
@@ -6356,8 +6428,8 @@ return {
     average = nan, 
   }, 
   [35987] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 3.5076, 
   }, 
   [35988] = { 
     volume = nan, 
@@ -6376,16 +6448,16 @@ return {
     average = nan, 
   }, 
   [35999] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 340.4999, 
   }, 
   [36000] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 60.99955, 
   }, 
   [36001] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 90.99855, 
   }, 
   [36002] = { 
     volume = nan, 
@@ -6484,8 +6556,8 @@ return {
     average = nan, 
   }, 
   [38169] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1075.0, 
   }, 
   [38173] = { 
     volume = nan, 
@@ -6544,8 +6616,8 @@ return {
     average = nan, 
   }, 
   [38612] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 732.9229, 
   }, 
   [38707] = { 
     volume = nan, 
@@ -6623,6 +6695,10 @@ return {
     volume = 808.0, 
     average = 39.59877777777779, 
   }, 
+  [38990] = { 
+    volume = 1.0, 
+    average = 105.0, 
+  }, 
   [38996] = { 
     volume = 1.0, 
     average = 540.9998, 
@@ -6672,12 +6748,12 @@ return {
     average = nan, 
   }, 
   [39062] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 449.98973333333333, 
   }, 
   [39063] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 5.0, 
+    average = 476.88349999999997, 
   }, 
   [39065] = { 
     volume = nan, 
@@ -6732,8 +6808,8 @@ return {
     average = nan, 
   }, 
   [39136] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 10.5, 
   }, 
   [39137] = { 
     volume = nan, 
@@ -6752,8 +6828,8 @@ return {
     average = 4.0, 
   }, 
   [39141] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 22.0, 
   }, 
   [39142] = { 
     volume = nan, 
@@ -6956,8 +7032,8 @@ return {
     average = nan, 
   }, 
   [39296] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 25.0, 
   }, 
   [39299] = { 
     volume = nan, 
@@ -6972,12 +7048,12 @@ return {
     average = nan, 
   }, 
   [39309] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 45.0, 
   }, 
   [39310] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 57.0, 
   }, 
   [39311] = { 
     volume = nan, 
@@ -7136,20 +7212,20 @@ return {
     average = nan, 
   }, 
   [39663] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 40.0, 
   }, 
   [39664] = { 
     volume = 3.0, 
     average = 129.9998, 
   }, 
   [39665] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 98.99996666666668, 
   }, 
   [39666] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 33.9998, 
   }, 
   [39667] = { 
     volume = 1.0, 
@@ -7296,12 +7372,12 @@ return {
     average = 65.99991538461539, 
   }, 
   [8000931] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 9.0, 
+    average = 129.5555, 
   }, 
   [8000932] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 6.0, 
+    average = 222.22, 
   }, 
   [8000952] = { 
     volume = 1240.0, 
@@ -7424,8 +7500,8 @@ return {
     average = nan, 
   }, 
   [41976] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 200.0, 
+    average = 0.4694, 
   }, 
   [41978] = { 
     volume = nan, 
@@ -7512,8 +7588,8 @@ return {
     average = 24.5, 
   }, 
   [42336] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 10.0, 
+    average = 39.5, 
   }, 
   [42342] = { 
     volume = 863.0, 
@@ -7656,8 +7732,8 @@ return {
     average = nan, 
   }, 
   [8001846] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 312.5, 
   }, 
   [8001855] = { 
     volume = 1.0, 
@@ -7688,8 +7764,8 @@ return {
     average = nan, 
   }, 
   [9000072] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 750.9898499999999, 
   }, 
   [9000084] = { 
     volume = nan, 
@@ -7716,8 +7792,8 @@ return {
     average = nan, 
   }, 
   [9000148] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1188.9999, 
   }, 
   [9000147] = { 
     volume = nan, 
@@ -7760,36 +7836,36 @@ return {
     average = 7.610977272727275, 
   }, 
   [35885] = { 
-    volume = 2651.0, 
-    average = 1.500813513513513, 
+    volume = 2020.0, 
+    average = 1.5205714285714285, 
   }, 
   [34724] = { 
-    volume = 4991.0, 
-    average = 0.33710357142857156, 
+    volume = 4460.0, 
+    average = 0.5760500000000001, 
   }, 
   [34725] = { 
-    volume = 72.0, 
-    average = 5.63694, 
+    volume = 138.0, 
+    average = 6.471608333333335, 
   }, 
   [34727] = { 
-    volume = 13.0, 
-    average = 0.6466000000000001, 
+    volume = 11.0, 
+    average = 0.768, 
   }, 
   [34726] = { 
-    volume = 49.0, 
-    average = 18.77912962962964, 
+    volume = 31.0, 
+    average = 14.216925, 
   }, 
   [35889] = { 
-    volume = 8.0, 
-    average = 0.7297, 
+    volume = 105.0, 
+    average = 0.5740999999999999, 
   }, 
   [35888] = { 
-    volume = 226.0, 
-    average = 1.1916533333333335, 
+    volume = 178.0, 
+    average = 0.7822200000000001, 
   }, 
   [35887] = { 
-    volume = 84.0, 
-    average = 0.099725, 
+    volume = nan, 
+    average = nan, 
   }, 
   [28188] = { 
     volume = 1784.0, 
@@ -7808,16 +7884,16 @@ return {
     average = 97.99, 
   }, 
   [45613] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 189.23985, 
   }, 
   [45614] = { 
     volume = 2.0, 
     average = 255.98955, 
   }, 
   [46501] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 4.0, 
+    average = 404.99725, 
   }, 
   [45611] = { 
     volume = nan, 
@@ -7844,8 +7920,8 @@ return {
     average = 19.054583673469395, 
   }, 
   [43130] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 6888.0, 
   }, 
   [9000323] = { 
     volume = 10.0, 
@@ -7900,8 +7976,8 @@ return {
     average = nan, 
   }, 
   [9001944] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 65.49985, 
   }, 
   [9001945] = { 
     volume = nan, 
@@ -7944,8 +8020,8 @@ return {
     average = nan, 
   }, 
   [9002142] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 75.0, 
   }, 
   [9002143] = { 
     volume = nan, 
@@ -7956,8 +8032,8 @@ return {
     average = nan, 
   }, 
   [9002157] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 144.0, 
   }, 
   [9002171] = { 
     volume = 1.0, 
@@ -7968,8 +8044,8 @@ return {
     average = nan, 
   }, 
   [9002173] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 2.0, 
+    average = 899.5, 
   }, 
   [9002186] = { 
     volume = 1.0, 
@@ -8020,8 +8096,8 @@ return {
     average = 70.0, 
   }, 
   [9002247] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 199.0, 
   }, 
   [9002248] = { 
     volume = nan, 
@@ -8032,8 +8108,8 @@ return {
     average = nan, 
   }, 
   [9002262] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 100.0, 
   }, 
   [9002263] = { 
     volume = 1.0, 
@@ -8052,8 +8128,8 @@ return {
     average = nan, 
   }, 
   [9002306] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 3.0, 
+    average = 49.989733333333334, 
   }, 
   [9002307] = { 
     volume = 3.0, 
@@ -8072,16 +8148,16 @@ return {
     average = 115.0903, 
   }, 
   [9002323] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 1299.9999, 
   }, 
   [9002336] = { 
     volume = nan, 
     average = nan, 
   }, 
   [9002337] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 6.0, 
+    average = 107.8322, 
   }, 
   [9002338] = { 
     volume = 2.0, 
@@ -8092,8 +8168,8 @@ return {
     average = nan, 
   }, 
   [9002352] = { 
-    volume = nan, 
-    average = nan, 
+    volume = 1.0, 
+    average = 198.9841, 
   }, 
   [9002353] = { 
     volume = 1.0, 
